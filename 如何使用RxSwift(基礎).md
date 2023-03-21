@@ -1,4 +1,3 @@
-# 如何使用RxSwift(基礎)
 RxSwift 是 ReactiveX（Reactive Extensions）在 Swift 語言中的實現，它是一種用於編寫響應式編程的框架。RxSwift 使您能夠處理異步事件和數據流，並提供了一種更優雅、易於理解的方式來處理這些任務。
 
 在開始使用 RxSwift 之前，請確保已經正確安裝和配置了 RxSwift。您可以使用 CocoaPods、Carthage或Swift Package Manager 將其添加到您的項目中。
